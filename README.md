@@ -20,7 +20,7 @@ Using data analytics tools, the project examines key sales metrics, product perf
 
 - Microsoft Excel – Data cleaning and preparation.
 - SQL – Data extraction and analysis.
-- Power BI / Tableau – Data visualization and dashboard development.
+- Tableau – Data visualization and dashboard development.
 
 ## Key Performance Indicators (KPIs)
 
